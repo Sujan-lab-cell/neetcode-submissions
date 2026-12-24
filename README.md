@@ -89,6 +89,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0344-reverse-string) |
@@ -105,6 +106,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0032-longest-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
