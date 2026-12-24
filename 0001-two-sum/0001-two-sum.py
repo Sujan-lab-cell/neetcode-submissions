@@ -1,9 +1,14 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
         seen={}
-        for n in range(len(nums)):
-            diff=target-nums[n]
+        for i in range(len(nums)):
+            diff=target-nums[i]
+
             if diff in seen:
-                return [seen[diff],n]
+                return [i,seen[diff]]
             else:
-                seen[nums[n]]=n
+                seen[nums[i]]=i
+
+            
+
+        
