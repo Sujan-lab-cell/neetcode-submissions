@@ -77,6 +77,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0027-remove-element) |
@@ -88,6 +89,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0027-remove-element) |
@@ -158,4 +160,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
