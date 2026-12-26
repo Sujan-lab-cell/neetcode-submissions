@@ -81,6 +81,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0015-3sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -94,6 +95,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0015-3sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0125-valid-palindrome) |
@@ -131,6 +133,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
@@ -156,6 +159,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0392-is-subsequence](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0392-is-subsequence) |
 ## Bracket Sequences
 |  |
@@ -178,4 +182,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
