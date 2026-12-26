@@ -81,6 +81,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0015-3sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0283-move-zeroes) |
@@ -93,6 +94,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0015-3sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -105,6 +107,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -167,4 +170,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0011-container-with-most-water) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sujan-lab-cell/neetcode-submissions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
