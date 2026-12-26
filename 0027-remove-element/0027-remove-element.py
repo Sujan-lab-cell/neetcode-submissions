@@ -1,14 +1,12 @@
 class Solution:
-    def removeElement(self, nums: List[int], val: int) -> int:
-        l=0
+    def removeElement(self, nums: list[int], val: int) -> int:
         k=0
-        for r in range(len(nums)):
-            if nums[r]!=val:
-                nums[l]=nums[r]
-                l+=1
+        for i in range(len(nums)):
+            if nums[i]==val:
+                i+=1
+            else:
+                nums[k]=nums[i]
                 k+=1
         return k
     
-
         
-       
